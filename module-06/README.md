@@ -6,6 +6,7 @@ This module covers how tests get the objects they need: how JUnit passes values 
 
 - [Module 6: Dependency Injection](#module-6-dependency-injection)
   - [Table of Contents](#table-of-contents)
+  - [Guides](#guides)
   - [The Domain: an OAuth 2.0 Token Service](#the-domain-an-oauth-20-token-service)
     - [Production classes](#production-classes)
     - [Test helpers](#test-helpers)
@@ -19,6 +20,16 @@ This module covers how tests get the objects they need: how JUnit passes values 
     - [How they are excluded](#how-they-are-excluded)
     - [How to override the exclusion](#how-to-override-the-exclusion)
     - [What to expect](#what-to-expect)
+
+## Guides
+
+Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module6/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+
+| Section | Guide |
+| --- | --- |
+| 1. Built-in Parameter Resolvers | [Built-in Parameter Resolvers](https://www.javanibble.com/junit-guides/learning-path/module6-section1/) |
+| 2. Custom Parameter Resolvers | [Custom Parameter Resolvers](https://www.javanibble.com/junit-guides/learning-path/module6-section2/) |
+| 3. Mocking with Mockito | [Mocking with Mockito](https://www.javanibble.com/junit-guides/learning-path/module6-section3/) |
 
 ## The Domain: an OAuth 2.0 Token Service
 

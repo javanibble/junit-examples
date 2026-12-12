@@ -6,6 +6,7 @@ This module covers the basics of JUnit: how to write a test, what can happen whe
 
 - [Module 1: Foundations](#module-1-foundations)
   - [Table of Contents](#table-of-contents)
+  - [Guides](#guides)
   - [The Domain: a Calculator](#the-domain-a-calculator)
   - [Running the Module](#running-the-module)
   - [Sections](#sections)
@@ -21,6 +22,20 @@ This module covers the basics of JUnit: how to write a test, what can happen whe
     - [How they are excluded](#how-they-are-excluded)
     - [How to override the exclusion](#how-to-override-the-exclusion)
     - [What to expect](#what-to-expect)
+
+## Guides
+
+Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module1/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+
+| Section | Guide |
+| --- | --- |
+| 1. Your First Test | [Your First Test](https://www.javanibble.com/junit-guides/learning-path/module1-section1/) |
+| 2. Test Outcomes | [Test Outcomes](https://www.javanibble.com/junit-guides/learning-path/module1-section2/) |
+| 3. Test Class Rules and Inheritance | [Test Class Rules and Inheritance](https://www.javanibble.com/junit-guides/learning-path/module1-section3/) |
+| 4. The Test Lifecycle | [The Test Lifecycle](https://www.javanibble.com/junit-guides/learning-path/module1-section4/) |
+| 5. The Test Tree | [The Test Tree](https://www.javanibble.com/junit-guides/learning-path/module1-section5/) |
+| 6. Annotation Inheritance | [Annotation Inheritance](https://www.javanibble.com/junit-guides/learning-path/module1-section6/) |
+| 7. Composed Annotations | [Composed Annotations](https://www.javanibble.com/junit-guides/learning-path/module1-section7/) |
 
 ## The Domain: a Calculator
 

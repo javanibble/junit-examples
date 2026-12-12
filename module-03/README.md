@@ -6,6 +6,7 @@ This module covers how tests appear in reports and how to switch them off respon
 
 - [Module 3: Readable and Skippable Tests](#module-3-readable-and-skippable-tests)
   - [Table of Contents](#table-of-contents)
+  - [Guides](#guides)
   - [The Domain: a Password Policy](#the-domain-a-password-policy)
     - [Production classes](#production-classes)
     - [Test helpers](#test-helpers)
@@ -18,6 +19,15 @@ This module covers how tests appear in reports and how to switch them off respon
     - [What the usual override does here](#what-the-usual-override-does-here)
     - [How to override @Disabled](#how-to-override-disabled)
     - [What to expect](#what-to-expect)
+
+## Guides
+
+Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module3/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+
+| Section | Guide |
+| --- | --- |
+| 1. Display Names | [Display Names](https://www.javanibble.com/junit-guides/learning-path/module3-section1/) |
+| 2. Disabling Tests | [Disabling Tests](https://www.javanibble.com/junit-guides/learning-path/module3-section2/) |
 
 ## The Domain: a Password Policy
 

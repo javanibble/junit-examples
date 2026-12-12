@@ -6,6 +6,7 @@ This module covers how to run the same test against many inputs: how to repeat a
 
 - [Module 7: Data-Driven Tests](#module-7-data-driven-tests)
   - [Table of Contents](#table-of-contents)
+  - [Guides](#guides)
   - [The Domain: IBANs, Payments and Tokens](#the-domain-ibans-payments-and-tokens)
     - [Production classes](#production-classes)
     - [Test helpers and data](#test-helpers-and-data)
@@ -24,6 +25,21 @@ This module covers how to run the same test against many inputs: how to repeat a
     - [How they are excluded](#how-they-are-excluded)
     - [How to override the exclusion](#how-to-override-the-exclusion)
     - [What to expect](#what-to-expect)
+
+## Guides
+
+Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module7/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+
+| Section | Guide |
+| --- | --- |
+| 1. Repeated Tests | [Repeated Tests](https://www.javanibble.com/junit-guides/learning-path/module7-section1/) |
+| 2. Consuming Arguments | [Consuming Arguments](https://www.javanibble.com/junit-guides/learning-path/module7-section2/) |
+| 3. Argument Sources | [Argument Sources](https://www.javanibble.com/junit-guides/learning-path/module7-section3/) |
+| 4. Argument Count Validation | [Argument Count Validation](https://www.javanibble.com/junit-guides/learning-path/module7-section4/) |
+| 5. Argument Conversion | [Argument Conversion](https://www.javanibble.com/junit-guides/learning-path/module7-section5/) |
+| 6. Argument Aggregation | [Argument Aggregation](https://www.javanibble.com/junit-guides/learning-path/module7-section6/) |
+| 7. Invocation Display Names | [Invocation Display Names](https://www.javanibble.com/junit-guides/learning-path/module7-section7/) |
+| 8. Parameterized Classes | [Parameterized Classes](https://www.javanibble.com/junit-guides/learning-path/module7-section8/) |
 
 ## The Domain: IBANs, Payments and Tokens
 

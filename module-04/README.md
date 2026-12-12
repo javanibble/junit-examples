@@ -6,6 +6,7 @@ This module covers how to organize a growing test suite: how JUnit creates test 
 
 - [Module 4: Structuring Test Suites](#module-4-structuring-test-suites)
   - [Table of Contents](#table-of-contents)
+  - [Guides](#guides)
   - [The Domain: a Bounded Stack and Money](#the-domain-a-bounded-stack-and-money)
     - [Production classes](#production-classes)
     - [Test helpers](#test-helpers)
@@ -19,6 +20,16 @@ This module covers how to organize a growing test suite: how JUnit creates test 
     - [How they are excluded](#how-they-are-excluded)
     - [How to override the exclusion](#how-to-override-the-exclusion)
     - [What to expect](#what-to-expect)
+
+## Guides
+
+Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module4/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+
+| Section | Guide |
+| --- | --- |
+| 1. Test Instance Lifecycle | [Test Instance Lifecycle](https://www.javanibble.com/junit-guides/learning-path/module4-section1/) |
+| 2. Nested Tests | [Nested Tests](https://www.javanibble.com/junit-guides/learning-path/module4-section2/) |
+| 3. Test Interfaces and Contract Tests | [Test Interfaces and Contract Tests](https://www.javanibble.com/junit-guides/learning-path/module4-section3/) |
 
 ## The Domain: a Bounded Stack and Money
 

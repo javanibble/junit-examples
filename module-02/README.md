@@ -6,6 +6,7 @@ This module covers how a test decides its result: how to check values with asser
 
 - [Module 2: Assertions, Assumptions and Exceptions](#module-2-assertions-assumptions-and-exceptions)
   - [Table of Contents](#table-of-contents)
+  - [Guides](#guides)
   - [The Domain: a Bank Account](#the-domain-a-bank-account)
     - [Production classes](#production-classes)
     - [Test helpers](#test-helpers)
@@ -19,6 +20,16 @@ This module covers how a test decides its result: how to check values with asser
     - [How they are excluded](#how-they-are-excluded)
     - [How to override the exclusion](#how-to-override-the-exclusion)
     - [What to expect](#what-to-expect)
+
+## Guides
+
+Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module2/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+
+| Section | Guide |
+| --- | --- |
+| 1. Assertions | [Assertions](https://www.javanibble.com/junit-guides/learning-path/module2-section1/) |
+| 2. Assumptions | [Assumptions](https://www.javanibble.com/junit-guides/learning-path/module2-section2/) |
+| 3. Exception Handling | [Exception Handling](https://www.javanibble.com/junit-guides/learning-path/module2-section3/) |
 
 ## The Domain: a Bank Account
 

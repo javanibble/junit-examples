@@ -6,6 +6,7 @@ This module covers how to run tests whose number or context isn't fixed in the c
 
 - [Module 8: Templates and Dynamic Tests](#module-8-templates-and-dynamic-tests)
   - [Table of Contents](#table-of-contents)
+  - [Guides](#guides)
   - [The Domain: Currencies, Consents, Primes and Scopes](#the-domain-currencies-consents-primes-and-scopes)
     - [Production classes](#production-classes)
     - [Test helpers and data](#test-helpers-and-data)
@@ -19,6 +20,16 @@ This module covers how to run tests whose number or context isn't fixed in the c
     - [How they are excluded](#how-they-are-excluded)
     - [How to override the exclusion](#how-to-override-the-exclusion)
     - [What to expect](#what-to-expect)
+
+## Guides
+
+Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module8/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+
+| Section | Guide |
+| --- | --- |
+| 1. Test Templates | [Test Templates](https://www.javanibble.com/junit-guides/learning-path/module8-section1/) |
+| 2. Class Templates | [Class Templates](https://www.javanibble.com/junit-guides/learning-path/module8-section2/) |
+| 3. Dynamic Tests | [Dynamic Tests](https://www.javanibble.com/junit-guides/learning-path/module8-section3/) |
 
 ## The Domain: Currencies, Consents, Primes and Scopes
 

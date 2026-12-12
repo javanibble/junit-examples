@@ -6,6 +6,7 @@ This module covers how to control a test run: how to run tests only in the right
 
 - [Module 5: Controlling What Runs, in What Order, and for How Long](#module-5-controlling-what-runs-in-what-order-and-for-how-long)
   - [Table of Contents](#table-of-contents)
+  - [Guides](#guides)
   - [The Domain: Configuration, Onboarding and Rate Limiting](#the-domain-configuration-onboarding-and-rate-limiting)
     - [Production classes](#production-classes)
     - [Test helpers](#test-helpers)
@@ -21,6 +22,17 @@ This module covers how to control a test run: how to run tests only in the right
     - [How they are excluded](#how-they-are-excluded)
     - [How to override the exclusion](#how-to-override-the-exclusion)
     - [What to expect](#what-to-expect)
+
+## Guides
+
+Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module5/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+
+| Section | Guide |
+| --- | --- |
+| 1. Conditional Execution | [Conditional Execution](https://www.javanibble.com/junit-guides/learning-path/module5-section1/) |
+| 2. Tags and Filtering | [Tags and Filtering](https://www.javanibble.com/junit-guides/learning-path/module5-section2/) |
+| 3. Execution Order | [Execution Order](https://www.javanibble.com/junit-guides/learning-path/module5-section3/) |
+| 4. Timeouts | [Timeouts](https://www.javanibble.com/junit-guides/learning-path/module5-section4/) |
 
 ## The Domain: Configuration, Onboarding and Rate Limiting
 

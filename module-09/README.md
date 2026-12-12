@@ -6,6 +6,7 @@ This module covers JUnit's built-in help for tests that touch the outside world:
 
 - [Module 9: Built-in Extensions and Parallel Execution](#module-9-built-in-extensions-and-parallel-execution)
   - [Table of Contents](#table-of-contents)
+  - [Guides](#guides)
   - [The Domain: Audit Logs, Sessions and Settings](#the-domain-audit-logs-sessions-and-settings)
     - [Production classes](#production-classes)
     - [Test helpers and data](#test-helpers-and-data)
@@ -21,6 +22,18 @@ This module covers JUnit's built-in help for tests that touch the outside world:
     - [What the usual override does here](#what-the-usual-override-does-here)
     - [How to run the race demo](#how-to-run-the-race-demo)
     - [What to expect](#what-to-expect)
+
+## Guides
+
+Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module9/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+
+| Section | Guide |
+| --- | --- |
+| 1. Temporary Directories | [Temporary Directories](https://www.javanibble.com/junit-guides/learning-path/module9-section1/) |
+| 2. Closing Resources Automatically | [Closing Resources Automatically](https://www.javanibble.com/junit-guides/learning-path/module9-section2/) |
+| 3. Default Locale and Time Zone | [Default Locale and Time Zone](https://www.javanibble.com/junit-guides/learning-path/module9-section3/) |
+| 4. System Properties | [System Properties](https://www.javanibble.com/junit-guides/learning-path/module9-section4/) |
+| 5. Parallel Execution | [Parallel Execution](https://www.javanibble.com/junit-guides/learning-path/module9-section5/) |
 
 ## The Domain: Audit Logs, Sessions and Settings
 
