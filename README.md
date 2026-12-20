@@ -28,7 +28,7 @@ The course has nine Maven modules, from a first `@Test` in Module 1 to test temp
 
 ## Guide
 
-The [JUnit Guide](https://www.javanibble.com/junit-guides/) on Java Nibble is the documentation for this repository. The [JUnit Learning Guide](https://www.javanibble.com/junit-guides/learning-path/junit-learning-guide/) has a page for every module and a step-by-step guide for every section, which explains the concepts behind the tests, walks through the code and points out common mistakes. Each module's README links to the guide for each of its sections. For a one-page summary of the JUnit API, see the [JUnit Quick Reference](https://www.javanibble.com/junit-guides/junit-quick-reference/).
+The [JUnit Guides](https://www.javanibble.com/junit-guides/) on Java Nibble are the documentation for this repository. Each module has a guide that explains the concepts behind the tests, walks through the code and points out common mistakes. Each module's README links to the part of its guide that covers each section.
 
 ## Getting Started
 
@@ -53,15 +53,15 @@ Work through the modules in order. They build on each other conceptually, but th
 
 | Module | Level | Topics | Domain under test | Documentation |
 | --- | --- | --- | --- | --- |
-| [1. Foundations](module-01/) | Beginner | First tests, test outcomes, class and method rules, lifecycle methods, the test tree, composed annotations | Calculator | [Module 1 Guide](https://www.javanibble.com/junit-guides/learning-path/module1/) |
-| [2. Assertions, assumptions and exceptions](module-02/) | Beginner | `Assertions`, AssertJ, `Assumptions`, `assertThrows` | Bank account | [Module 2 Guide](https://www.javanibble.com/junit-guides/learning-path/module2/) |
-| [3. Readable and skippable tests](module-03/) | Beginner | `@DisplayName`, display name generators, `@Disabled` | Password policy | [Module 3 Guide](https://www.javanibble.com/junit-guides/learning-path/module3/) |
-| [4. Structuring test suites](module-04/) | Intermediate | Test instance lifecycle, `@Nested`, test interfaces and contract tests | Bounded stack, money | [Module 4 Guide](https://www.javanibble.com/junit-guides/learning-path/module4/) |
-| [5. Controlling what runs, in what order, and for how long](module-05/) | Intermediate | Conditional execution, tags, execution order, `@Timeout` | App config, onboarding flow, rate limiter | [Module 5 Guide](https://www.javanibble.com/junit-guides/learning-path/module5/) |
-| [6. Dependency injection](module-06/) | Intermediate | Built-in and custom `ParameterResolver`s, Mockito | OAuth 2.0 client-credentials service | [Module 6 Guide](https://www.javanibble.com/junit-guides/learning-path/module6/) |
-| [7. Data-driven tests](module-07/) | Intermediate to advanced | `@RepeatedTest`, `@ParameterizedTest`, argument sources, conversion and aggregation, `@ParameterizedClass` | IBANs, payments, token validation | [Module 7 Guide](https://www.javanibble.com/junit-guides/learning-path/module7/) |
-| [8. Templates and dynamic tests](module-08/) | Advanced | `@TestTemplate`, `@ClassTemplate`, `@TestFactory` | Currency conversion, consents, primes, OAuth scopes | [Module 8 Guide](https://www.javanibble.com/junit-guides/learning-path/module8/) |
-| [9. Built-in extensions and parallel execution](module-09/) | Advanced | `@TempDir`, `@AutoClose`, `@DefaultLocale`, `@DefaultTimeZone`, system properties, parallel execution | Audit log, amount formatting, session expiry, issuer settings | [Module 9 Guide](https://www.javanibble.com/junit-guides/learning-path/module9/) |
+| [1. Foundations](module-01/) | Beginner | First tests, test outcomes, class and method rules, lifecycle methods, the test tree, composed annotations | Calculator | [Module 1 Guide](https://www.javanibble.com/junit-guides/junit-getting-started/) |
+| [2. Assertions, assumptions and exceptions](module-02/) | Beginner | `Assertions`, AssertJ, `Assumptions`, `assertThrows` | Bank account | [Module 2 Guide](https://www.javanibble.com/junit-guides/junit-assertions-assumptions-exceptions/) |
+| [3. Readable and skippable tests](module-03/) | Beginner | `@DisplayName`, display name generators, `@Disabled` | Password policy | [Module 3 Guide](https://www.javanibble.com/junit-guides/junit-readable-skippable-tests/) |
+| [4. Structuring test suites](module-04/) | Intermediate | Test instance lifecycle, `@Nested`, test interfaces and contract tests | Bounded stack, money | [Module 4 Guide](https://www.javanibble.com/junit-guides/junit-structuring-test-suites/) |
+| [5. Controlling what runs, in what order, and for how long](module-05/) | Intermediate | Conditional execution, tags, execution order, `@Timeout` | App config, onboarding flow, rate limiter | [Module 5 Guide](https://www.javanibble.com/junit-guides/junit-controlling-test-execution/) |
+| [6. Dependency injection](module-06/) | Intermediate | Built-in and custom `ParameterResolver`s, Mockito | OAuth 2.0 client-credentials service | [Module 6 Guide](https://www.javanibble.com/junit-guides/junit-dependency-injection/) |
+| [7. Data-driven tests](module-07/) | Intermediate to advanced | `@RepeatedTest`, `@ParameterizedTest`, argument sources, conversion and aggregation, `@ParameterizedClass` | IBANs, payments, token validation | [Module 7 Guide](https://www.javanibble.com/junit-guides/junit-data-driven-tests/) |
+| [8. Templates and dynamic tests](module-08/) | Advanced | `@TestTemplate`, `@ClassTemplate`, `@TestFactory` | Currency conversion, consents, primes, OAuth scopes | [Module 8 Guide](https://www.javanibble.com/junit-guides/junit-templates-dynamic-tests/) |
+| [9. Built-in extensions and parallel execution](module-09/) | Advanced | `@TempDir`, `@AutoClose`, `@DefaultLocale`, `@DefaultTimeZone`, system properties, parallel execution | Audit log, amount formatting, session expiry, issuer settings | [Module 9 Guide](https://www.javanibble.com/junit-guides/junit-extensions-parallel-execution/) |
 
 
 ## Running Tests

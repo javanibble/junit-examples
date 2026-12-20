@@ -25,15 +25,15 @@ This module covers JUnit's built-in help for tests that touch the outside world:
 
 ## Guides
 
-Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module9/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+The Java Nibble guide [Built-in Extensions and Parallel Execution in JUnit 6](https://www.javanibble.com/junit-guides/junit-extensions-parallel-execution/) covers this module. It explains the concepts behind the tests, walks through the code, and points out common mistakes. Read a section's part of the guide, then run and change its tests.
 
 | Section | Guide |
 | --- | --- |
-| 1. Temporary Directories | [Temporary Directories](https://www.javanibble.com/junit-guides/learning-path/module9-section1/) |
-| 2. Closing Resources Automatically | [Closing Resources Automatically](https://www.javanibble.com/junit-guides/learning-path/module9-section2/) |
-| 3. Default Locale and Time Zone | [Default Locale and Time Zone](https://www.javanibble.com/junit-guides/learning-path/module9-section3/) |
-| 4. System Properties | [System Properties](https://www.javanibble.com/junit-guides/learning-path/module9-section4/) |
-| 5. Parallel Execution | [Parallel Execution](https://www.javanibble.com/junit-guides/learning-path/module9-section5/) |
+| 1. Temporary Directories | [Temporary Directories](https://www.javanibble.com/junit-guides/junit-extensions-parallel-execution/#3-temporary-directories) |
+| 2. Closing Resources Automatically | [Closing Resources Automatically](https://www.javanibble.com/junit-guides/junit-extensions-parallel-execution/#4-closing-resources-automatically) |
+| 3. Default Locale and Time Zone | [Default Locale and Time Zone](https://www.javanibble.com/junit-guides/junit-extensions-parallel-execution/#5-default-locale-and-time-zone) |
+| 4. System Properties | [System Properties](https://www.javanibble.com/junit-guides/junit-extensions-parallel-execution/#6-system-properties) |
+| 5. Parallel Execution | [Parallel Execution](https://www.javanibble.com/junit-guides/junit-extensions-parallel-execution/#7-parallel-execution) |
 
 ## The Domain: Audit Logs, Sessions and Settings
 

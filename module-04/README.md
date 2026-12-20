@@ -23,13 +23,13 @@ This module covers how to organize a growing test suite: how JUnit creates test 
 
 ## Guides
 
-Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module4/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+The Java Nibble guide [Structuring Test Suites in JUnit 6](https://www.javanibble.com/junit-guides/junit-structuring-test-suites/) covers this module. It explains the concepts behind the tests, walks through the code, and points out common mistakes. Read a section's part of the guide, then run and change its tests.
 
 | Section | Guide |
 | --- | --- |
-| 1. Test Instance Lifecycle | [Test Instance Lifecycle](https://www.javanibble.com/junit-guides/learning-path/module4-section1/) |
-| 2. Nested Tests | [Nested Tests](https://www.javanibble.com/junit-guides/learning-path/module4-section2/) |
-| 3. Test Interfaces and Contract Tests | [Test Interfaces and Contract Tests](https://www.javanibble.com/junit-guides/learning-path/module4-section3/) |
+| 1. Test Instance Lifecycle | [The Test Instance Lifecycle](https://www.javanibble.com/junit-guides/junit-structuring-test-suites/#3-the-test-instance-lifecycle) |
+| 2. Nested Tests | [Nested Tests](https://www.javanibble.com/junit-guides/junit-structuring-test-suites/#4-nested-tests) |
+| 3. Test Interfaces and Contract Tests | [Test Interfaces and Contract Tests](https://www.javanibble.com/junit-guides/junit-structuring-test-suites/#5-test-interfaces-and-contract-tests) |
 
 ## The Domain: a Bounded Stack and Money
 

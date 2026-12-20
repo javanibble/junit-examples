@@ -28,18 +28,18 @@ This module covers how to run the same test against many inputs: how to repeat a
 
 ## Guides
 
-Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module7/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+The Java Nibble guide [Data-Driven Tests in JUnit 6](https://www.javanibble.com/junit-guides/junit-data-driven-tests/) covers this module. It explains the concepts behind the tests, walks through the code, and points out common mistakes. Read a section's part of the guide, then run and change its tests.
 
 | Section | Guide |
 | --- | --- |
-| 1. Repeated Tests | [Repeated Tests](https://www.javanibble.com/junit-guides/learning-path/module7-section1/) |
-| 2. Consuming Arguments | [Consuming Arguments](https://www.javanibble.com/junit-guides/learning-path/module7-section2/) |
-| 3. Argument Sources | [Argument Sources](https://www.javanibble.com/junit-guides/learning-path/module7-section3/) |
-| 4. Argument Count Validation | [Argument Count Validation](https://www.javanibble.com/junit-guides/learning-path/module7-section4/) |
-| 5. Argument Conversion | [Argument Conversion](https://www.javanibble.com/junit-guides/learning-path/module7-section5/) |
-| 6. Argument Aggregation | [Argument Aggregation](https://www.javanibble.com/junit-guides/learning-path/module7-section6/) |
-| 7. Invocation Display Names | [Invocation Display Names](https://www.javanibble.com/junit-guides/learning-path/module7-section7/) |
-| 8. Parameterized Classes | [Parameterized Classes](https://www.javanibble.com/junit-guides/learning-path/module7-section8/) |
+| 1. Repeated Tests | [Repeated Tests](https://www.javanibble.com/junit-guides/junit-data-driven-tests/#3-repeated-tests) |
+| 2. Consuming Arguments | [Parameterized Tests](https://www.javanibble.com/junit-guides/junit-data-driven-tests/#4-parameterized-tests) |
+| 3. Argument Sources | [Argument Sources](https://www.javanibble.com/junit-guides/junit-data-driven-tests/#5-argument-sources) |
+| 4. Argument Count Validation | [Argument Count Validation](https://www.javanibble.com/junit-guides/junit-data-driven-tests/#6-argument-count-validation) |
+| 5. Argument Conversion | [Argument Conversion](https://www.javanibble.com/junit-guides/junit-data-driven-tests/#7-argument-conversion) |
+| 6. Argument Aggregation | [Argument Aggregation](https://www.javanibble.com/junit-guides/junit-data-driven-tests/#8-argument-aggregation) |
+| 7. Invocation Display Names | [Invocation Display Names](https://www.javanibble.com/junit-guides/junit-data-driven-tests/#9-invocation-display-names) |
+| 8. Parameterized Classes | [Parameterized Classes](https://www.javanibble.com/junit-guides/junit-data-driven-tests/#10-parameterized-classes) |
 
 ## The Domain: IBANs, Payments and Tokens
 

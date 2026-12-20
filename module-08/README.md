@@ -23,13 +23,13 @@ This module covers how to run tests whose number or context isn't fixed in the c
 
 ## Guides
 
-Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module8/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+The Java Nibble guide [Templates and Dynamic Tests in JUnit 6](https://www.javanibble.com/junit-guides/junit-templates-dynamic-tests/) covers this module. It explains the concepts behind the tests, walks through the code, and points out common mistakes. Read a section's part of the guide, then run and change its tests.
 
 | Section | Guide |
 | --- | --- |
-| 1. Test Templates | [Test Templates](https://www.javanibble.com/junit-guides/learning-path/module8-section1/) |
-| 2. Class Templates | [Class Templates](https://www.javanibble.com/junit-guides/learning-path/module8-section2/) |
-| 3. Dynamic Tests | [Dynamic Tests](https://www.javanibble.com/junit-guides/learning-path/module8-section3/) |
+| 1. Test Templates | [Test Templates](https://www.javanibble.com/junit-guides/junit-templates-dynamic-tests/#3-test-templates) |
+| 2. Class Templates | [Class Templates](https://www.javanibble.com/junit-guides/junit-templates-dynamic-tests/#4-class-templates) |
+| 3. Dynamic Tests | [Dynamic Tests](https://www.javanibble.com/junit-guides/junit-templates-dynamic-tests/#5-dynamic-tests) |
 
 ## The Domain: Currencies, Consents, Primes and Scopes
 

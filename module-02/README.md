@@ -23,13 +23,13 @@ This module covers how a test decides its result: how to check values with asser
 
 ## Guides
 
-Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module2/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+The Java Nibble guide [Assertions, Assumptions and Exceptions in JUnit 6](https://www.javanibble.com/junit-guides/junit-assertions-assumptions-exceptions/) covers this module. It explains the concepts behind the tests, walks through the code, and points out common mistakes. Read a section's part of the guide, then run and change its tests.
 
 | Section | Guide |
 | --- | --- |
-| 1. Assertions | [Assertions](https://www.javanibble.com/junit-guides/learning-path/module2-section1/) |
-| 2. Assumptions | [Assumptions](https://www.javanibble.com/junit-guides/learning-path/module2-section2/) |
-| 3. Exception Handling | [Exception Handling](https://www.javanibble.com/junit-guides/learning-path/module2-section3/) |
+| 1. Assertions | [Assertions](https://www.javanibble.com/junit-guides/junit-assertions-assumptions-exceptions/#3-assertions) |
+| 2. Assumptions | [Assumptions](https://www.javanibble.com/junit-guides/junit-assertions-assumptions-exceptions/#4-assumptions) |
+| 3. Exception Handling | [Exception Handling](https://www.javanibble.com/junit-guides/junit-assertions-assumptions-exceptions/#5-exception-handling) |
 
 ## The Domain: a Bank Account
 

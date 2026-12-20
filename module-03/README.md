@@ -22,12 +22,12 @@ This module covers how tests appear in reports and how to switch them off respon
 
 ## Guides
 
-Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module3/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+The Java Nibble guide [Readable and Skippable Tests in JUnit 6](https://www.javanibble.com/junit-guides/junit-readable-skippable-tests/) covers this module. It explains the concepts behind the tests, walks through the code, and points out common mistakes. Read a section's part of the guide, then run and change its tests.
 
 | Section | Guide |
 | --- | --- |
-| 1. Display Names | [Display Names](https://www.javanibble.com/junit-guides/learning-path/module3-section1/) |
-| 2. Disabling Tests | [Disabling Tests](https://www.javanibble.com/junit-guides/learning-path/module3-section2/) |
+| 1. Display Names | [Display Names](https://www.javanibble.com/junit-guides/junit-readable-skippable-tests/#3-display-names) |
+| 2. Disabling Tests | [Disabling Tests](https://www.javanibble.com/junit-guides/junit-readable-skippable-tests/#5-disabling-tests) |
 
 ## The Domain: a Password Policy
 

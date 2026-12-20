@@ -25,17 +25,17 @@ This module covers the basics of JUnit: how to write a test, what can happen whe
 
 ## Guides
 
-Each section has a step-by-step guide in the [Java Nibble JUnit Guide](https://www.javanibble.com/junit-guides/learning-path/module1/). The guides explain the concepts behind the tests, walk through the code, and point out common mistakes. Read a section's guide, then run and change its tests.
+The Java Nibble guide [Getting Started With JUnit 6](https://www.javanibble.com/junit-guides/junit-getting-started/) covers this module. It explains the concepts behind the tests, walks through the code, and points out common mistakes. Read a section's part of the guide, then run and change its tests.
 
 | Section | Guide |
 | --- | --- |
-| 1. Your First Test | [Your First Test](https://www.javanibble.com/junit-guides/learning-path/module1-section1/) |
-| 2. Test Outcomes | [Test Outcomes](https://www.javanibble.com/junit-guides/learning-path/module1-section2/) |
-| 3. Test Class Rules and Inheritance | [Test Class Rules and Inheritance](https://www.javanibble.com/junit-guides/learning-path/module1-section3/) |
-| 4. The Test Lifecycle | [The Test Lifecycle](https://www.javanibble.com/junit-guides/learning-path/module1-section4/) |
-| 5. The Test Tree | [The Test Tree](https://www.javanibble.com/junit-guides/learning-path/module1-section5/) |
-| 6. Annotation Inheritance | [Annotation Inheritance](https://www.javanibble.com/junit-guides/learning-path/module1-section6/) |
-| 7. Composed Annotations | [Composed Annotations](https://www.javanibble.com/junit-guides/learning-path/module1-section7/) |
+| 1. Your First Test | [Writing Our First Test](https://www.javanibble.com/junit-guides/junit-getting-started/#3-writing-our-first-test) |
+| 2. Test Outcomes | [Test Outcomes](https://www.javanibble.com/junit-guides/junit-getting-started/#4-test-outcomes) |
+| 3. Test Class Rules and Inheritance | [Test Class Rules and Inheritance](https://www.javanibble.com/junit-guides/junit-getting-started/#5-test-class-rules-and-inheritance) |
+| 4. The Test Lifecycle | [The Test Lifecycle](https://www.javanibble.com/junit-guides/junit-getting-started/#6-the-test-lifecycle) |
+| 5. The Test Tree | [The Test Tree](https://www.javanibble.com/junit-guides/junit-getting-started/#7-the-test-tree) |
+| 6. Annotation Inheritance | [Annotation Inheritance](https://www.javanibble.com/junit-guides/junit-getting-started/#8-annotation-inheritance) |
+| 7. Composed Annotations | [Composed Annotations](https://www.javanibble.com/junit-guides/junit-getting-started/#9-composed-annotations) |
 
 ## The Domain: a Calculator
 
